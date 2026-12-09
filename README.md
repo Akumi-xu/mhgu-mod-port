@@ -18,6 +18,8 @@
 
 可只做普通特效版、只做全特效版，或同时交付两版。普通版通过官方 Recomp 与 Forge 加载，沿用游戏入口和 GU 绘制能力。全特效版通过匹配的自定义 Recomp 宿主绘制已选的专用网格、光带、遮挡及折射层。两版共用动作、判定和音效。[双版制作与验收步骤](mhgu-mod-port/references/audio-and-effects.md#普通特效版与全特效版怎么做)
 
+v1.1.0 已同步本机的武器与刀鞘缩放、摇杆响应、肩键布局及 Android APK 启动载荷验证流程。 [动作与输入回归](mhgu-mod-port/references/motion-and-input.md#移动缩放与输入专项回归)
+
 ### 优点与局限
 
 | 优点 | 使用条件与局限 |
@@ -26,7 +28,7 @@
 | 从待机、动作混合、换手到收势一起检查猎人、武器和鞘。先平地，再台阶，最后空中与落地。 | 案例来自太刀和盾斧。其他武器、平台、骨架或游戏版本要重新核对轨道、握点、窗口和坐标。 |
 | 按招式事件区分共有挥刀、成功提示和实际追击。实战录音可找出漏层、怪物声遮蔽及多段叠加削波。 | 需要原作素材或录像、可运行的 GU 环境、输入与音画取证工具。技能本身提供流程，游戏、提取器、自动实按工具和实录由使用者准备。 |
 
-案例来自 Windows Recomp／Forge 的 60 fps 测试，其中太刀派生回归使用 Recomp 0.21.7 和 Forge 2.0.0。本版核验了技能格式、包内引用和示例配置。其他平台及新项目的兼容性需要各自实测。音画范围是武器和猎人自身的招式，环境反馈沿用目标游戏。
+案例来自 Windows Recomp／Forge 的 60 fps 测试和部分 Android RP5 专项实测，其中太刀派生回归使用 Recomp 0.21.7 和 Forge 2.0.0。本版核验了技能格式、包内引用和示例配置。其他平台及新项目的兼容性需要各自实测。音画范围是武器和猎人自身的招式，环境反馈沿用目标游戏。
 
 [技能正文](mhgu-mod-port/SKILL.md) · [范围与精度](mhgu-mod-port/references/scope.md) · [动作与输入](mhgu-mod-port/references/motion-and-input.md) · [音画验收](mhgu-mod-port/references/audio-and-effects.md)
 
@@ -44,6 +46,8 @@ A bilingual Chinese/English Codex skill for porting weapon moves to Monster Hunt
 
 Build standard effects, full effects, or both. The standard edition uses stock Recomp, Forge, GU rendering and the existing game entry. The full edition uses a matching custom Recomp host for selected meshes, ribbons, occlusion and refraction. Both share motion, combat resolution and sound. [Edition comparison, build steps and verification](mhgu-mod-port/references/audio-and-effects.en.md#building-the-standard-effects-and-full-effects-editions)
 
+v1.1.0 also covers weapon and sheath scale, stick response, shoulder layouts, and verification of the plugin and assets loaded by a custom Android APK. [Motion and input regressions](mhgu-mod-port/references/motion-and-input.en.md#movement-scale-and-input-regressions)
+
 ### Strengths and limitations
 
 | Strength | Practical limitation |
@@ -52,6 +56,6 @@ Build standard effects, full effects, or both. The standard edition uses stock R
 | Tracks the hunter, weapon and sheath from idle through blending, hand-off and recovery. Ground routes come first, then ledges, aerial routes and landing. | The examples come from Long Sword and Charge Blade. Recheck attachment bones, timing windows and coordinates for each weapon, platform and version. |
 | Separates swing sounds, counter confirmation and delayed hits. Capturing the battle mix helps find missing layers, masked cues and clipping. | You supply source material or footage, a working GU environment, input instrumentation and capture tools. The distribution contains the workflow. |
 
-The cases draw on 60 fps Windows Recomp and Forge testing. The Long Sword route regression used Recomp 0.21.7 and Forge 2.0.0. The release checks cover skill format, bundled references and interface metadata. Other platforms and new projects require their own gameplay tests. Imported audio and effects are limited to moves belonging to the weapon or hunter. Environmental feedback comes from the target game.
+The cases draw on 60 fps Windows Recomp and Forge testing and targeted Android tests on a Retroid Pocket 5. The Long Sword route regression used Recomp 0.21.7 and Forge 2.0.0. The release checks cover skill format, bundled references and interface metadata. Other platforms and new projects require their own gameplay tests. Imported audio and effects are limited to moves belonging to the weapon or hunter. Environmental feedback comes from the target game.
 
 [Skill guide](mhgu-mod-port/SKILL.en.md) · [Scope and fidelity](mhgu-mod-port/references/scope.en.md) · [Motion and input](mhgu-mod-port/references/motion-and-input.en.md) · [Audio and effects](mhgu-mod-port/references/audio-and-effects.en.md)
