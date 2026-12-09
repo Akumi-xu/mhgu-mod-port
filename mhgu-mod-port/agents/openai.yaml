@@ -1,0 +1,4 @@
+interface:
+  display_name: "MHGU MOD 本机移植与验收"
+  short_description: "优先实按地面全派生，检查猎人和装备偏移、吞键、招式漏声与战斗音量"
+  default_prompt: "使用 $mhgu-mod-port 移植武器招式，先核对地面全部派生和回待机姿势，再测台阶与空中，并用实录核对武器和猎人的招式音画。"
